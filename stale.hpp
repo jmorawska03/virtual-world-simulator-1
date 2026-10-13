@@ -1,0 +1,77 @@
+#ifndef STALE_HPP
+#define STALE_HPP
+
+#define BIT_ZNAKU 1
+#define DWA_WIERSZE 2
+#define MAX 128
+#define ZWIEKSZENIE_ROZMIARU_KROTNOSC 2
+#define NASTEPNA_TURA 1
+#define G_KRAWEDZ 7
+#define L_KRAWEDZ 41
+#define P_KRAWEDZ 148
+#define D_KRAWEDZ 224
+#define INDEX_POLA 1
+#define WYMIARY_SIATKI 3
+#define SRODEK_SIATKI 4
+#define LICZBA_BITOW 8
+
+#define LICZBA_ROSLIN 5
+#define LICZBA_ROZPRZESTRZENIEN_TURA 3
+#define INICJATYWA_ROSLINY 0
+#define ZWIEKSZENIE_SILY 3
+
+#define TRAWA_SYMBOL 'T'
+#define TRAWA_ID 1
+#define TRAWA_SILA 0
+
+#define MLECZ_SYMBOL 'M'
+#define MLECZ_ID 2
+#define MLECZ_SILA 0
+
+#define GUARANA_SYMBOL 'G'
+#define GUARANA_ID 3
+#define GUARANA_SILA 0
+
+#define JAGODY_SYMBOL 'J'
+#define JAGODY_ID 4
+#define JAGODA_SILA 99
+
+#define BARSZCZ_SYMBOL 'B'
+#define BARSZCZ_ID 5
+#define BARSZCZ_SILA 10
+
+#define WILK_SYMBOL '>'
+#define WILK_ID 1
+#define WILK_SILA 9
+#define WILK_INICJATYWA 5
+
+#define OWCA_SYMBOL 'O'
+#define OWCA_ID 2
+#define OWCA_SILA 4
+#define OWCA_INICJATYWA 4
+
+#define LIS_SYMBOL 'L'
+#define LIS_ID 3
+#define LIS_SILA 3
+#define LIS_INICJATYWA 7
+
+#define ZOLW_SYMBOL 'Z'
+#define ZOLW_ID 4
+#define ZOLW_SILA 2
+#define ZOLW_INICJATYWA 1
+#define ZMIANA_POLOZENIA 75
+#define ODPARCIE_ATAKU_SILA 5
+
+#define ANTYLOPA_SYMBOL 'A'
+#define ANTYLOPA_ID 5
+#define ANTYLOPA_SILA 4
+#define ANTYLOPA_INICJATYWA 4
+#define SZANSA_NA_UCIECZKE 50
+
+#define CZLOWIEK_SYMBOL 'C'
+#define CZLOWIEK_ID 0
+#define CZLOWIEK_SILA 5
+#define CZLOWIEK_INICJATYWA 4
+#define UMIEJETNOSC_ILE_TUR 5
+
+#endif
